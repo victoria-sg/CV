@@ -8,6 +8,7 @@
   "availability": "Disponible para oportunidades en desarrollo de software, soporte TI y docencia",
   "photo": "images/Victoria.jpg",
   "pdfFileName": "CV-Victoria-Sagnay.pdf",
+  "onlineCvUrl": "https://victoria-sg.github.io/CV/",
   "heroIntro": "Ingeniera de Software por la Universidad Estatal de Milagro (UNEMI), con experiencia práctica en desarrollo de módulos web y sistemas empresariales, operaciones tecnológicas y docencia suplente ocasional. Autora del proyecto de titulación EPP Monitor con FastAPI, React y YOLOv8.",
   "summaryTitle": "Perfil híbrido entre ingeniería de software, soporte TI y docencia",
   "summaryParagraphs": [

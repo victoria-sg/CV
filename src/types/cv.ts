@@ -22,6 +22,7 @@ export interface ProfileData {
   availability: string;
   photo: string;
   pdfFileName: string;
+  onlineCvUrl?: string;
   heroIntro: string;
   summaryTitle: string;
   summaryParagraphs: string[];

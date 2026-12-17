@@ -362,6 +362,71 @@ export function buildCvDocDefinition(
     }
   );
 
+  if (profile.onlineCvUrl) {
+    content.push({
+      table: {
+        widths: ['*'],
+        body: [
+          [
+            {
+              columns: [
+                {
+                  width: 62,
+                  qr: profile.onlineCvUrl,
+                  fit: 58,
+                  foreground: COLOR_BLACK,
+                  background: '#FFFFFF',
+                  eccLevel: 'M'
+                },
+                {
+                  width: '*',
+                  stack: [
+                    {
+                      text: 'CURRÍCULUM VIRTUAL Y CREDENCIALES',
+                      fontSize: 8.5,
+                      bold: true,
+                      color: COLOR_BLACK,
+                      characterSpacing: 0.9,
+                      margin: [0, 2, 0, 3]
+                    },
+                    {
+                      text: 'Escanea el código QR o abre el enlace para ver la versión interactiva, el proyecto EPP Monitor y los documentos verificables:',
+                      fontSize: 8.25,
+                      color: COLOR_MUTED,
+                      margin: [0, 0, 0, 4]
+                    },
+                    {
+                      text: profile.onlineCvUrl,
+                      link: profile.onlineCvUrl,
+                      decoration: 'underline',
+                      bold: true,
+                      fontSize: 8.5,
+                      color: COLOR_BLACK
+                    }
+                  ]
+                }
+              ],
+              columnGap: 14,
+              margin: [10, 8, 10, 8]
+            }
+          ]
+        ]
+      },
+      layout: {
+        hLineWidth: () => 0.6,
+        vLineWidth: () => 0.6,
+        hLineColor: () => COLOR_RULE,
+        vLineColor: () => COLOR_RULE,
+        paddingLeft: () => 0,
+        paddingRight: () => 0,
+        paddingTop: () => 0,
+        paddingBottom: () => 0
+      },
+      unbreakable: true,
+      margin: [0, 14, 0, 0]
+    });
+  }
+
   return {
     pageSize: 'A4',
     pageOrientation: 'portrait',

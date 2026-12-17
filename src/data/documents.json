@@ -1,0 +1,55 @@
+{
+  "sectionTitle": "Documentos, Certificados y Reconocimientos",
+  "sectionSubtitle": "Haz clic en «Ver PDF» o «Ver imagen» para inspeccionar cada credencial en el visor integrado o descárgala directamente.",
+  "items": [
+    {
+      "id": "doc-titulo-ingenieria",
+      "title": "Certificado de Registro de Título — Ingeniera de Software",
+      "category": "degree",
+      "categoryLabel": "Título de Tercer Nivel",
+      "issuer": "Ministerio de Educación, Deporte y Cultura (MINEDEC) · SNIESE — UNEMI",
+      "date": "14/09/2026",
+      "credentialId": "SNIESE 1024-2026-3452992",
+      "fileName": "titulo-ingenieria-software.pdf",
+      "filePath": "documents/titulo-ingenieria-software.pdf",
+      "description": "Certificado oficial de registro de título nacional de tercer nivel de grado otorgado por la Universidad Estatal de Milagro en el área de Tecnologías de la Información y la Comunicación (TIC). Verificable en www.educacionsuperior.gob.ec."
+    },
+    {
+      "id": "doc-aws-cloud",
+      "title": "AWS Academy Graduate — Introduction to Cloud Semester 1",
+      "category": "certification",
+      "categoryLabel": "Certificación Cloud",
+      "issuer": "AWS Academy (Amazon Web Services)",
+      "date": "25/09/2024",
+      "credentialId": "60 horas · Credly",
+      "fileName": "AWS-Academy-Introduction-to-Cloud-Semester-1.pdf",
+      "filePath": "documents/AWS_Academy_Graduate___Introduction_to_Cloud_Semester_1___Training_Badge_Badge20261217-20-1mo6lc.pdf",
+      "verifyUrl": "https://www.credly.com/go/ZabkxHW6",
+      "description": "Certificado de finalización e insignia digital (60 horas) en fundamentos de computación en la nube AWS Academy."
+    },
+    {
+      "id": "doc-titulo-bachiller",
+      "title": "Título de Bachiller Técnico — Área Técnica de Servicios: Informática",
+      "category": "degree",
+      "categoryLabel": "Título de Bachiller",
+      "issuer": "Unidad Educativa «Río Amazonas» · Ministerio de Educación",
+      "date": "28/01/2022",
+      "credentialId": "Nota 9,78 / 10",
+      "fileName": "Titulo-Bachiller-Tecnico-Informatica.jpeg",
+      "filePath": "images/TituloBachiller.jpeg",
+      "description": "Título oficial de Bachiller Técnico en Informática obtenido en Guayas con calificación de 9,78 sobre 10."
+    },
+    {
+      "id": "doc-mencion-honor",
+      "title": "Mención de Honor — Mejores Promedios en Aprovechamiento y Conducta",
+      "category": "honor",
+      "categoryLabel": "Reconocimiento Académico",
+      "issuer": "Unidad Educativa «Río Amazonas»",
+      "date": "18/03/2022",
+      "credentialId": "Período 2021–2022",
+      "fileName": "Mencion-de-Honor-Victoria-Sagnay.jpeg",
+      "filePath": "images/MencionDeHonor.jpeg",
+      "description": "Distinción académica por obtener los mejores promedios en aprovechamiento y conducta durante el Tercer Curso de Bachillerato paralelo «A»."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "fullName": "Mercedes Victoria Sagñay Guamán",
+  "shortName": "Victoria Sagñay",
+  "initials": "VS",
+  "headline": "Ingeniera de Software & Docente Suplente en Tecnología",
+  "subheadline": "Desarrollo Full-Stack · Soporte TI · Universidad Estatal de Milagro",
+  "location": "Ecuador · Presencial / Remoto",
+  "availability": "Disponible para oportunidades en desarrollo de software, soporte TI y docencia",
+  "photo": "images/Victoria.jpg",
+  "pdfFileName": "CV-Victoria-Sagnay.pdf",
+  "heroIntro": "Ingeniera de Software por la Universidad Estatal de Milagro (UNEMI), con experiencia práctica en desarrollo de módulos web y sistemas empresariales, operaciones tecnológicas y docencia suplente ocasional. Autora del proyecto de titulación EPP Monitor con FastAPI, React y YOLOv8.",
+  "summaryTitle": "Perfil híbrido entre ingeniería de software, soporte TI y docencia",
+  "summaryParagraphs": [
+    "Ingeniera de Software titulada en el área de Tecnologías de la Información y la Comunicación (TIC), con título de tercer nivel de grado registrado oficialmente ante el SNIESE. Mi formación une el desarrollo full-stack moderno con la operación técnica y el acompañamiento educativo.",
+    "En el ámbito de software he desarrollado módulos de inventario, fiscalización, control de metraje y bobina en bodega, validación de sesiones y permisos de usuario, portales de mantenimiento y formularios wizard en Rodas Telecomunicaciones (RodNet S.A.S.), además de liderar mi proyecto de titulación EPP Monitor integrando FastAPI, React 19, TypeScript y visión por computadora con YOLOv8.",
+    "Complemento este perfil con experiencia en operaciones tecnológicas universitarias en la Universidad Estatal de Milagro (UNEMI) (mantenimiento preventivo y correctivo, inventario y soporte a usuarios) y práctica como docente suplente ocasional."
+  ],
+  "pillars": [
+    {
+      "tag": "01 / INGENIERÍA & TI",
+      "title": "Desarrollo Full-Stack y Operaciones Tecnológicas",
+      "description": "Construcción de aplicaciones con React, TypeScript, Python y FastAPI; módulos de bodega, inventario, permisos, reportes y soporte/mantenimiento de infraestructura TI."
+    },
+    {
+      "tag": "02 / DOCENCIA",
+      "title": "Docencia Suplente y Acompañamiento Técnico",
+      "description": "Continuidad pedagógica en aula, explicación clara de fundamentos tecnológicos, guía práctica a estudiantes y asistencia técnica cercana a usuarios."
+    }
+  ],
+  "metrics": [
+    {
+      "value": "UNEMI",
+      "label": "Ingeniera de Software (SNIESE 2026)"
+    },
+    {
+      "value": "EPP Monitor",
+      "label": "Proyecto de Titulación (YOLOv8 · FastAPI · React)"
+    },
+    {
+      "value": "2",
+      "label": "Prácticas preprofesionales (RodNet · UNEMI)"
+    },
+    {
+      "value": "Suplente",
+      "label": "Experiencia como docente ocasional"
+    }
+  ]
+}

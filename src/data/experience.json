@@ -1,0 +1,82 @@
+{
+  "sectionNumber": "02",
+  "sectionTitle": "Experiencia y Proyectos Destacados",
+  "sectionSubtitle": "Trayectoria práctica en desarrollo full-stack, soporte en operaciones tecnológicas y docencia suplente ocasional.",
+  "items": [
+    {
+      "id": "exp-tesis-epp",
+      "category": "engineering",
+      "categoryLabel": "Proyecto de Titulación",
+      "role": "Desarrolladora Full-Stack — Proyecto de Titulación «EPP Monitor»",
+      "organization": "Universidad Estatal de Milagro (UNEMI)",
+      "location": "Milagro, Ecuador",
+      "period": "2026",
+      "current": false,
+      "summary": "Sistema de monitoreo de Equipos de Protección Personal (EPP) para el sector industrial, orientado a detectar incumplimientos de seguridad en tiempo real mediante visión por computadora y centralizar la gestión operativa en un dashboard administrativo.",
+      "achievements": [
+        "Implementé la detección automática de incumplimientos de EPP con YOLOv8, generación de alertas en tiempo real y activación de sirenas ante eventos detectados.",
+        "Construí la API REST del backend con Python, FastAPI, SQLAlchemy, tareas asíncronas en Celery y autenticación segura mediante JWT.",
+        "Desarrollé la aplicación web administrativa con React 19, TypeScript, Vite y Tailwind CSS, integrando Redux Toolkit y formularios validados con Formik + Yup para métricas, reportes y tablas maestras.",
+        "Estructuré el proyecto en arquitectura modular de repositorios independientes (submódulos Git para backend y frontend)."
+      ],
+      "tags": ["React 19", "TypeScript", "FastAPI", "Python", "YOLOv8", "SQLAlchemy", "Celery", "Tailwind CSS"],
+      "link": {
+        "label": "Ver repositorio en GitHub",
+        "url": "https://github.com/victoria-sg/tesis_epp"
+      }
+    },
+    {
+      "id": "exp-unemi-ops",
+      "category": "engineering",
+      "categoryLabel": "Práctica Preprofesional · TI",
+      "role": "Practicante de Operaciones Tecnológicas y Soporte TI",
+      "organization": "Universidad Estatal de Milagro (UNEMI) — Sección de Operaciones Tecnológicas",
+      "location": "Milagro, Ecuador",
+      "period": "09 sep 2025 — 07 nov 2025",
+      "current": false,
+      "summary": "Apoyo operativo en infraestructura tecnológica universitaria, asegurando la continuidad operativa de equipos de cómputo y atendiendo requerimientos técnicos de usuarios.",
+      "achievements": [
+        "Ejecuté mantenimiento preventivo y correctivo de estaciones de trabajo e infraestructura tecnológica institucional.",
+        "Realicé el levantamiento y actualización de inventario de equipos tecnológicos y mobiliario asignado.",
+        "Brindé soporte y asistencia técnica directa a usuarios en incidencias de operación diaria.",
+        "Efectué configuración, optimización de rendimiento e instalación de software y hardware en equipos institucionales."
+      ],
+      "tags": ["Soporte Técnico", "Mantenimiento Preventivo y Correctivo", "Inventario TI", "Hardware & Software", "Optimización de Equipos"]
+    },
+    {
+      "id": "exp-rodnet",
+      "category": "engineering",
+      "categoryLabel": "Práctica Preprofesional · Software",
+      "role": "Practicante de Desarrollo de Software",
+      "organization": "Rodas Telecomunicaciones (RodNet S.A.S.)",
+      "location": "Ecuador",
+      "period": "04 abr 2025 — 24 jul 2025",
+      "current": false,
+      "summary": "Mantenimiento evolutivo y desarrollo de nuevos módulos sobre la plataforma interna y portales web operativos de RodNet S.A.S. y Workcom.",
+      "achievements": [
+        "Implementé módulos de inventario y fiscalización, fortaleciendo el control y trazabilidad operativa del sistema.",
+        "Incorporé mecanismos de validación de sesiones y permisos de usuarios para proteger el acceso por roles.",
+        "Desarrollé funcionalidades específicas de metraje y bobina dentro del módulo de bodega, además de validar las funciones de reportes de bodega.",
+        "Participé en el desarrollo de la web de mantenimiento para RodNet y Workcom, y diseñé e implementé un formulario tipo wizard para el apartado de networking."
+      ],
+      "tags": ["Mantenimiento de Sistemas", "Inventario & Bodega", "Fiscalización", "Sesiones y Permisos", "Formulario Wizard", "Networking"]
+    },
+    {
+      "id": "exp-docente-suplente",
+      "category": "teaching",
+      "categoryLabel": "Docencia",
+      "role": "Docente Suplente Ocasional",
+      "organization": "Educación y Formación en Tecnología",
+      "location": "Ecuador",
+      "period": "Ocasional",
+      "current": false,
+      "summary": "Acompañamiento docente en sesiones académicas de reemplazo, garantizando la continuidad pedagógica, la claridad expositiva y el apoyo práctico a estudiantes.",
+      "achievements": [
+        "Impartí clases de suplencia manteniendo la secuencia de contenidos planificados y el ritmo de avance del grupo.",
+        "Expliqué conceptos técnicos y procedimentales de forma accesible, resolviendo dudas individuales y grupales en aula.",
+        "Guié ejercicios prácticos y actividades de refuerzo orientadas a consolidar competencias digitales y lógicas."
+      ],
+      "tags": ["Docencia Suplente", "Continuidad Pedagógica", "Acompañamiento Estudiantil", "Enseñanza Práctica TIC"]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "sectionNumber": "03",
+  "sectionTitle": "Formación Académica y Credenciales",
+  "sectionSubtitle": "Títulos académicos, formación en AWS Cloud y reconocimientos verificables disponibles para consulta y descarga.",
+  "items": [
+    {
+      "id": "edu-ingenieria-unemi",
+      "degree": "Ingeniera de Software",
+      "institution": "Universidad Estatal de Milagro (UNEMI)",
+      "location": "Milagro, Ecuador",
+      "period": "Registro: 14 sep 2026",
+      "status": "Título de Tercer Nivel de Grado · Nacional",
+      "description": "Formación universitaria en el área de Tecnologías de la Información y la Comunicación (TIC), orientada al análisis, diseño, construcción, pruebas y mantenimiento de sistemas de software.",
+      "highlights": [
+        "Registro SNIESE N.º 1024-2026-3452992 (Ministerio de Educación, Deporte y Cultura).",
+        "Campo de conocimiento: Tecnologías de la Información y la Comunicación (TIC).",
+        "Proyecto de titulación: EPP Monitor — Monitoreo de Equipos de Protección Personal con visión por computadora (YOLOv8), FastAPI y React.",
+        "Título de tercer nivel de grado habilitado para ingreso a posgrado."
+      ],
+      "documentId": "doc-titulo-ingenieria"
+    },
+    {
+      "id": "edu-aws-cloud",
+      "degree": "AWS Academy Graduate — Introduction to Cloud Semester 1",
+      "institution": "AWS Academy (Amazon Web Services)",
+      "location": "Modalidad Online",
+      "period": "25 sep 2024",
+      "status": "Formación Cloud · 60 horas",
+      "description": "Programa oficial de fundamentos de computación en la nube sobre infraestructura, servicios principales, seguridad y conceptos de arquitectura en AWS.",
+      "highlights": [
+        "Certificación de finalización por 60 horas de formación.",
+        "Insignia digital verificable en Credly (credly.com/go/ZabkxHW6)."
+      ],
+      "documentId": "doc-aws-cloud"
+    },
+    {
+      "id": "edu-bachiller",
+      "degree": "Bachiller Técnico en Informática",
+      "institution": "Unidad Educativa «Río Amazonas»",
+      "location": "Guayas, Ecuador",
+      "period": "28 ene 2022",
+      "status": "Área Técnica de Servicios · Calificación 9,78 / 10",
+      "description": "Formación técnica de bachillerato en el área de servicios informáticos, culminada con alto rendimiento académico y reconocimiento estudiantil.",
+      "highlights": [
+        "Calificación final de graduación: 9,78 / 10.",
+        "Mención de Honor por mejores promedios en aprovechamiento y conducta (período lectivo 2021–2022)."
+      ],
+      "documentId": "doc-titulo-bachiller"
+    }
+  ]
+}

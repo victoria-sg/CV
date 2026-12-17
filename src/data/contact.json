@@ -1,0 +1,25 @@
+{
+  "sectionNumber": "05",
+  "sectionTitle": "Contacto",
+  "sectionSubtitle": "Disponible para colaborar en desarrollo de software, operaciones tecnológicas y docencia en TIC.",
+  "email": "victoria.sagnay2004@gmail.com",
+  "phone": "+593 97 946 2164",
+  "location": "Ecuador · Presencial / Remoto",
+  "availabilityNote": "Disponible para oportunidades laborales, proyectos de software y docencia.",
+  "ctaTitle": "¿Necesitas una copia lista para imprimir o compartir?",
+  "ctaDescription": "Genera al instante la versión editorial en formato A4 real con diseño monocromático optimizado para pantalla e impresión.",
+  "socialLinks": [
+    {
+      "label": "LinkedIn",
+      "handle": "linkedin.com/in/victoria-sagnay",
+      "url": "https://www.linkedin.com/",
+      "type": "linkedin"
+    },
+    {
+      "label": "GitHub",
+      "handle": "github.com/victoria-sg",
+      "url": "https://github.com/victoria-sg",
+      "type": "github"
+    }
+  ]
+}

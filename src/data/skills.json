@@ -1,0 +1,85 @@
+{
+  "sectionNumber": "04",
+  "sectionTitle": "Habilidades e Idiomas",
+  "sectionSubtitle": "Competencias técnicas consolidadas en desarrollo full-stack, fundamentos cloud AWS y soporte TI, junto con capacidades pedagógicas.",
+  "technicalTitle": "Competencias Técnicas",
+  "technical": [
+    {
+      "group": "Frontend & Interfaces Web",
+      "items": [
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vite",
+        "Redux Toolkit",
+        "Formik & Yup",
+        "Formularios Wizard",
+        "Diseño Web Responsivo"
+      ]
+    },
+    {
+      "group": "Backend, APIs & Visión Artificial",
+      "items": [
+        "Python",
+        "FastAPI",
+        "SQLAlchemy",
+        "REST APIs",
+        "Celery",
+        "Autenticación JWT",
+        "YOLOv8 (Visión por Computadora)",
+        "Control de Sesiones y Permisos"
+      ]
+    },
+    {
+      "group": "Cloud (AWS) & Sistemas Empresariales",
+      "items": [
+        "AWS Cloud Foundations (AWS Academy)",
+        "Fundamentos de Arquitectura Cloud",
+        "Módulos de Inventario y Bodega",
+        "Control de Metraje y Bobina",
+        "Fiscalización y Reportes",
+        "Tablas Maestras y Dashboards"
+      ]
+    },
+    {
+      "group": "Soporte TI, Infraestructura & Herramientas",
+      "items": [
+        "Mantenimiento Preventivo y Correctivo",
+        "Soporte Técnico a Usuarios",
+        "Configuración y Optimización de Equipos",
+        "Instalación de Hardware y Software",
+        "Git & GitHub (Submódulos)",
+        "pnpm"
+      ]
+    }
+  ],
+  "pedagogicalTitle": "Competencias Pedagógicas",
+  "pedagogical": [
+    {
+      "group": "Práctica Docente",
+      "items": [
+        "Docencia Suplente Ocasional",
+        "Continuidad Pedagógica",
+        "Comunicación Técnica Clara",
+        "Acompañamiento en Aula"
+      ]
+    },
+    {
+      "group": "Formación & Soporte",
+      "items": [
+        "Asistencia y Orientación a Usuarios",
+        "Resolución Práctica de Problemas",
+        "Documentación Técnica",
+        "Enfoque Práctico en TIC"
+      ]
+    }
+  ],
+  "languagesTitle": "Idiomas",
+  "languages": [
+    {
+      "name": "Español",
+      "proficiency": "Nativo",
+      "level": 100
+    }
+  ]
+}

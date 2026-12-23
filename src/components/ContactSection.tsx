@@ -112,20 +112,22 @@ export function ContactSection({
             <div className="mt-6 border-t border-[#E4E4E7] pt-5 dark:border-[#27272A]">
               <p className="text-xs text-[#52525B] dark:text-[#A1A1AA]">{data.availabilityNote}</p>
 
-              <div className="mt-4 flex flex-wrap gap-2.5">
-                {data.socialLinks.map((link) => (
-                  <a
-                    key={link.label}
-                    href={link.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-md border border-[#E4E4E7] bg-[#F4F4F5] px-3 py-2 text-xs font-medium text-[#0A0A0A] transition-colors hover:border-[#0A0A0A] dark:border-[#27272A] dark:bg-[#0A0A0A] dark:text-[#FAFAFA] dark:hover:border-[#FAFAFA]"
-                  >
-                    <span>{link.label}</span>
-                    <ArrowUpRight className="h-3.5 w-3.5" />
-                  </a>
-                ))}
-              </div>
+              {data.socialLinks.length > 0 && (
+                <div className="mt-4 flex flex-wrap gap-2.5">
+                  {data.socialLinks.map((link) => (
+                    <a
+                      key={link.label}
+                      href={link.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-md border border-[#E4E4E7] bg-[#F4F4F5] px-3 py-2 text-xs font-medium text-[#0A0A0A] transition-colors hover:border-[#0A0A0A] dark:border-[#27272A] dark:bg-[#0A0A0A] dark:text-[#FAFAFA] dark:hover:border-[#FAFAFA]"
+                    >
+                      <span>{link.label}</span>
+                      <ArrowUpRight className="h-3.5 w-3.5" />
+                    </a>
+                  ))}
+                </div>
+              )}
             </div>
           </Reveal>
 

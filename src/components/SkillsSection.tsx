@@ -1,17 +1,18 @@
-import { BookOpen, Code2, Languages } from 'lucide-react';
+import { BookOpen, Briefcase, ClipboardCheck, Code2, Languages } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { Reveal, StaggerContainer, StaggerItem } from './MotionPrimitives';
 import { SectionHeader } from './SectionHeader';
-import type { SkillGroup, SkillsData } from '../types/cv';
+import type { CvProfileKey, SkillGroup, SkillsData } from '../types/cv';
 
 interface SkillsSectionProps {
   data: SkillsData;
+  profileKey?: CvProfileKey;
 }
 
 interface SkillColumnProps {
   title: string;
   groups: SkillGroup[];
-  icon: 'code' | 'teaching';
+  icon: 'code' | 'teaching' | 'service' | 'checklist';
 }
 
 function SkillColumn({ title, groups, icon }: SkillColumnProps) {
@@ -19,7 +20,10 @@ function SkillColumn({ title, groups, icon }: SkillColumnProps) {
     <div className="rounded-xl border border-[#E4E4E7] bg-[#F4F4F5] p-6 dark:border-[#27272A] dark:bg-[#141414] sm:p-7">
       <div className="flex items-center gap-2.5 border-b border-[#E4E4E7] pb-4 dark:border-[#27272A]">
         <span className="inline-flex h-8 w-8 items-center justify-center rounded-md bg-[#0A0A0A] text-white dark:bg-[#FAFAFA] dark:text-[#0A0A0A]">
-          {icon === 'code' ? <Code2 className="h-4 w-4" /> : <BookOpen className="h-4 w-4" />}
+          {icon === 'code' && <Code2 className="h-4 w-4" />}
+          {icon === 'teaching' && <BookOpen className="h-4 w-4" />}
+          {icon === 'service' && <Briefcase className="h-4 w-4" />}
+          {icon === 'checklist' && <ClipboardCheck className="h-4 w-4" />}
         </span>
         <h3 className="text-lg font-semibold tracking-tight text-[#0A0A0A] dark:text-[#FAFAFA]">
           {title}
@@ -49,7 +53,8 @@ function SkillColumn({ title, groups, icon }: SkillColumnProps) {
   );
 }
 
-export function SkillsSection({ data }: SkillsSectionProps) {
+export function SkillsSection({ data, profileKey = 'default' }: SkillsSectionProps) {
+  const isAtencion = profileKey === 'atencion';
   return (
     <section
       id="habilidades"
@@ -64,10 +69,18 @@ export function SkillsSection({ data }: SkillsSectionProps) {
 
         <div className="grid gap-6 lg:grid-cols-2">
           <Reveal>
-            <SkillColumn title={data.technicalTitle} groups={data.technical} icon="code" />
+            <SkillColumn
+              title={data.technicalTitle}
+              groups={data.technical}
+              icon={isAtencion ? 'service' : 'code'}
+            />
           </Reveal>
           <Reveal delay={0.08}>
-            <SkillColumn title={data.pedagogicalTitle} groups={data.pedagogical} icon="teaching" />
+            <SkillColumn
+              title={data.pedagogicalTitle}
+              groups={data.pedagogical}
+              icon={isAtencion ? 'checklist' : 'teaching'}
+            />
           </Reveal>
         </div>
 

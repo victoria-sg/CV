@@ -1,6 +1,6 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { BookOpen, Code2, ExternalLink, Layers, MapPin } from 'lucide-react';
+import { BookOpen, Code2, ExternalLink, Layers, MapPin, Store } from 'lucide-react';
 import { SectionHeader } from './SectionHeader';
 import type { ExperienceCategory, ExperienceData } from '../types/cv';
 
@@ -10,23 +10,36 @@ interface ExperienceSectionProps {
 
 type FilterOption = 'all' | ExperienceCategory;
 
-const FILTER_TABS: { id: FilterOption; label: string }[] = [
-  { id: 'all', label: 'Toda la trayectoria' },
-  { id: 'engineering', label: 'Ingeniería de Software' },
-  { id: 'teaching', label: 'Docencia y Mentoría' }
-];
-
 export function ExperienceSection({ data }: ExperienceSectionProps) {
   const [activeFilter, setActiveFilter] = useState<FilterOption>('all');
+
+  useEffect(() => {
+    setActiveFilter('all');
+  }, [data]);
 
   const counts = useMemo(
     () => ({
       all: data.items.length,
+      service: data.items.filter((i) => i.category === 'service').length,
       engineering: data.items.filter((i) => i.category === 'engineering').length,
       teaching: data.items.filter((i) => i.category === 'teaching').length
     }),
     [data.items]
   );
+
+  const filterTabs = useMemo(() => {
+    const hasService = counts.service > 0;
+    const allTabs: { id: FilterOption; label: string }[] = [
+      { id: 'all', label: 'Toda la trayectoria' },
+      { id: 'service', label: 'Atención al Cliente' },
+      {
+        id: 'engineering',
+        label: hasService ? 'Soporte y Sistemas' : 'Ingeniería de Software'
+      },
+      { id: 'teaching', label: hasService ? 'Comunicación y Docencia' : 'Docencia y Mentoría' }
+    ];
+    return allTabs.filter((tab) => tab.id === 'all' || counts[tab.id] > 0);
+  }, [counts]);
 
   const filteredItems = useMemo(() => {
     if (activeFilter === 'all') {
@@ -52,7 +65,7 @@ export function ExperienceSection({ data }: ExperienceSectionProps) {
           aria-label="Filtrar experiencia profesional"
           className="mb-10 inline-flex flex-wrap gap-2 rounded-lg border border-[#E4E4E7] bg-[#F4F4F5] p-1.5 dark:border-[#27272A] dark:bg-[#141414]"
         >
-          {FILTER_TABS.map((tab) => {
+          {filterTabs.map((tab) => {
             const isActive = activeFilter === tab.id;
             return (
               <button
@@ -76,6 +89,7 @@ export function ExperienceSection({ data }: ExperienceSectionProps) {
                 )}
                 <span className="relative z-10 inline-flex items-center gap-1.5">
                   {tab.id === 'all' && <Layers className="h-3.5 w-3.5" />}
+                  {tab.id === 'service' && <Store className="h-3.5 w-3.5" />}
                   {tab.id === 'engineering' && <Code2 className="h-3.5 w-3.5" />}
                   {tab.id === 'teaching' && <BookOpen className="h-3.5 w-3.5" />}
                   <span>{tab.label}</span>
@@ -111,12 +125,14 @@ export function ExperienceSection({ data }: ExperienceSectionProps) {
                     <div className="flex flex-wrap items-center gap-2">
                       <span
                         className={`inline-flex items-center gap-1.5 rounded px-2 py-0.5 font-mono text-[11px] font-medium uppercase ${
-                          item.category === 'engineering'
+                          item.category === 'engineering' || item.category === 'service'
                             ? 'bg-[#0A0A0A] text-white dark:bg-[#FAFAFA] dark:text-[#0A0A0A]'
                             : 'border border-[#0A0A0A] text-[#0A0A0A] dark:border-[#FAFAFA] dark:text-[#FAFAFA]'
                         }`}
                       >
-                        {item.category === 'engineering' ? (
+                        {item.category === 'service' ? (
+                          <Store className="h-3 w-3" />
+                        ) : item.category === 'engineering' ? (
                           <Code2 className="h-3 w-3" />
                         ) : (
                           <BookOpen className="h-3 w-3" />

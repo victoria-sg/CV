@@ -1,5 +1,6 @@
-export type ExperienceCategory = 'engineering' | 'teaching';
+export type ExperienceCategory = 'engineering' | 'teaching' | 'service';
 export type DocumentCategory = 'degree' | 'teaching' | 'certification' | 'honor';
+export type CvProfileKey = 'default' | 'atencion';
 
 export interface HighlightMetric {
   value: string;
@@ -21,10 +22,14 @@ export interface ProfileData {
   location: string;
   availability: string;
   photo: string;
+  photoBadgeLeft?: string;
+  photoBadgeRight?: string;
   pdfFileName: string;
   onlineCvUrl?: string;
+  pdfQrDescription?: string;
   heroIntro: string;
   summaryTitle: string;
+  summarySubtitle?: string;
   summaryParagraphs: string[];
   pillars: PillarItem[];
   metrics: HighlightMetric[];

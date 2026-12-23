@@ -12,7 +12,10 @@ export function AboutSection({ profile }: AboutSectionProps) {
       <SectionHeader
         number="01"
         title={profile.summaryTitle}
-        subtitle="Integración continua entre la práctica profesional de software y la pedagogía en educación superior."
+        subtitle={
+          profile.summarySubtitle ??
+          'Integración continua entre la práctica profesional de software y la pedagogía en educación superior.'
+        }
       />
 
       <div className="grid gap-10 lg:grid-cols-12">

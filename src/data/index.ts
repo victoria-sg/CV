@@ -4,8 +4,10 @@ import educationJson from './education.json';
 import documentsJson from './documents.json';
 import skillsJson from './skills.json';
 import contactJson from './contact.json';
+import atencionJson from './profiles/atencion.json';
 import type {
   ContactData,
+  CvProfileKey,
   DocumentsData,
   EducationData,
   ExperienceData,
@@ -29,3 +31,32 @@ export const cvData: FullCvData = {
   skills: skillsData,
   contact: contactData
 };
+
+export const atencionCvData: FullCvData = {
+  profile: atencionJson.profile as ProfileData,
+  experience: atencionJson.experience as ExperienceData,
+  education: atencionJson.education as EducationData,
+  documents: atencionJson.documents as DocumentsData,
+  skills: atencionJson.skills as SkillsData,
+  contact: {
+    ...contactData,
+    ...atencionJson.contact
+  } as ContactData
+};
+
+export function resolveProfileKeyFromSearch(search: string): CvProfileKey {
+  try {
+    const params = new URLSearchParams(search);
+    const raw = params.get('perfil')?.trim().toLowerCase();
+    if (raw === 'atencion' || raw === 'farmacia' || raw === 'atencion-cliente') {
+      return 'atencion';
+    }
+  } catch {
+    // Ignore malformed query strings
+  }
+  return 'default';
+}
+
+export function getCvData(profileKey: CvProfileKey): FullCvData {
+  return profileKey === 'atencion' ? atencionCvData : cvData;
+}

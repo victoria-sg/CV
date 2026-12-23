@@ -68,7 +68,9 @@ export function EducationDocumentsSection({
         subtitle={education.sectionSubtitle}
       />
 
-      <StaggerContainer className="grid gap-5 md:grid-cols-3">
+      <StaggerContainer
+        className={`grid gap-5 ${education.items.length === 2 ? 'md:grid-cols-2' : 'md:grid-cols-3'}`}
+      >
         {education.items.map((edu) => {
           const linkedDoc = edu.documentId ? docById.get(edu.documentId) : undefined;
           return (

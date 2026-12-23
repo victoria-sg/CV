@@ -1,0 +1,287 @@
+{
+  "profile": {
+    "fullName": "Mercedes Victoria Sagñay Guamán",
+    "shortName": "Victoria Sagñay",
+    "initials": "VS",
+    "headline": "Atención al Cliente · Caja e Inventario",
+    "subheadline": "Servicio en Mostrador · Control de Stock y Vencimientos · Manejo de Sistemas",
+    "location": "Ecuador · Modalidad Presencial",
+    "availability": "Disponible de inmediato para atención al cliente y apoyo operativo en farmacia",
+    "photo": "images/Victoria.jpg",
+    "photoBadgeLeft": "ATENCIÓN AL CLIENTE",
+    "photoBadgeRight": "CAJA · INVENTARIO",
+    "pdfFileName": "CV-Victoria-Sagnay-Atencion.pdf",
+    "onlineCvUrl": "https://victoria-sg.github.io/CV/?perfil=atencion",
+    "pdfQrDescription": "Escanea el código QR o abre el enlace para ver el currículum virtual y los títulos y reconocimientos verificables:",
+    "heroIntro": "Persona responsable, puntual y orientada al buen trato, con experiencia como encargada de tienda comercial (atención en mostrador, manejo de caja, control de inventario y vencimientos). Además, cuento con formación superior en sistemas e informática que me permite adaptarme con rapidez a plataformas de facturación, stock y atención en farmacia.",
+    "summaryTitle": "Perfil orientado al servicio, orden operativo y confianza",
+    "summarySubtitle": "Experiencia práctica en atención directa al público, administración de tienda y manejo ágil de sistemas informáticos.",
+    "summaryParagraphs": [
+      "Cuento con experiencia de seis meses como encargada de una tienda comercial, desempeñando atención cordial al cliente en mostrador, manejo responsable de caja y cobros, control de inventario y fechas de vencimiento, gestión de pedidos a proveedores, apertura y cierre de local, y organización integral de perchas.",
+      "Complemento este desempeño con prácticas en asistencia directa a usuarios y control de inventarios en la Universidad Estatal de Milagro (UNEMI), manejo de sistemas de inventario y reportes de bodega en RodNet S.A.S., y experiencia ocasional como docente suplente, fortaleciendo la comunicación clara, la paciencia y la resolución ordenada de requerimientos.",
+      "Destaco por mi honestidad, compromiso, rapidez para aprender protocolos de atención y facilidad para trabajar en equipo y operar herramientas digitales de punto de venta, facturación y control de stock."
+    ],
+    "pillars": [
+      {
+        "tag": "01 / ATENCIÓN Y CAJA",
+        "title": "Servicio Cordial en Mostrador",
+        "description": "Trato amable y respetuoso, orientación clara al cliente, cobros precisos, cuadre diario de caja y cuidado de la presentación y limpieza del local."
+      },
+      {
+        "tag": "02 / INVENTARIO Y SISTEMAS",
+        "title": "Control de Stock y Vencimientos",
+        "description": "Reposición oportuna, revisión de fechas de caducidad, pedidos a proveedores, registro ordenado y rápido dominio de sistemas informáticos."
+      }
+    ],
+    "metrics": [
+      {
+        "value": "6 meses",
+        "label": "Encargada de tienda comercial"
+      },
+      {
+        "value": "Caja & Stock",
+        "label": "Cobros, pedidos y vencimientos"
+      },
+      {
+        "value": "9,78 / 10",
+        "label": "Bachiller Técnico · Mención de Honor"
+      },
+      {
+        "value": "UNEMI",
+        "label": "Título de 3er Nivel · Dominio de sistemas"
+      }
+    ]
+  },
+  "experience": {
+    "sectionNumber": "02",
+    "sectionTitle": "Experiencia Laboral",
+    "sectionSubtitle": "Trayectoria centrada en atención al cliente, manejo de tienda, control de inventario y soporte ordenado a usuarios.",
+    "items": [
+      {
+        "id": "exp-tienda-comercial",
+        "category": "service",
+        "categoryLabel": "Atención al Cliente",
+        "role": "Encargada de Tienda",
+        "organization": "Tienda Comercial",
+        "location": "Ecuador",
+        "period": "Duración: 6 meses",
+        "current": false,
+        "summary": "Responsable de la operación diaria del local, garantizando atención cordial en mostrador, manejo confiable de caja y control continuo de productos.",
+        "achievements": [
+          "Atendí directamente al cliente en mostrador con trato amable, paciencia y orientación oportuna en cada compra.",
+          "Administré el manejo de caja, cobros diarios, entrega de cambios y control básico de ingresos.",
+          "Realicé el control de inventario, reposición constante y revisión periódica de fechas de vencimiento para evitar mermas.",
+          "Gestioné pedidos a proveedores, recepción y verificación de mercadería según stock disponible.",
+          "Ejecuté la apertura y cierre del local, manteniendo limpieza, orden y correcta organización de perchas y productos."
+        ],
+        "tags": [
+          "Atención en Mostrador",
+          "Manejo de Caja",
+          "Control de Inventario",
+          "Control de Vencimientos",
+          "Pedidos a Proveedores",
+          "Apertura y Cierre"
+        ]
+      },
+      {
+        "id": "exp-unemi-soporte-atencion",
+        "category": "engineering",
+        "categoryLabel": "Soporte y Control TI",
+        "role": "Practicante — Operaciones Tecnológicas y Asistencia a Usuarios",
+        "organization": "Universidad Estatal de Milagro (UNEMI) — Sección de Operaciones Tecnológicas",
+        "location": "Milagro, Ecuador",
+        "period": "09 sep 2025 — 07 nov 2025",
+        "current": false,
+        "summary": "Atención directa a requerimientos de usuarios y apoyo en el registro, control y cuidado de equipos y mobiliario institucional.",
+        "achievements": [
+          "Brindé soporte y asistencia directa a usuarios con trato cordial y solución ordenada de incidencias.",
+          "Realicé el levantamiento y actualización de inventarios de equipos tecnológicos y mobiliario.",
+          "Apoyé en el mantenimiento, configuración y verificación operativa de equipos de cómputo."
+        ],
+        "tags": ["Atención a Usuarios", "Control de Inventarios", "Trabajo Organizado", "Soporte Operativo"]
+      },
+      {
+        "id": "exp-rodnet-inventario",
+        "category": "engineering",
+        "categoryLabel": "Sistemas de Inventario",
+        "role": "Practicante — Sistemas de Inventario y Bodega",
+        "organization": "Rodas Telecomunicaciones (RodNet S.A.S.)",
+        "location": "Ecuador",
+        "period": "04 abr 2025 — 24 jul 2025",
+        "current": false,
+        "summary": "Apoyo en sistemas administrativos orientados a control de bodega, inventario, validación de reportes y gestión ordenada de registros.",
+        "achievements": [
+          "Participé en módulos de inventario, fiscalización y control detallado de existencias en bodega.",
+          "Verifiqué funciones de reportes y validación de permisos de usuario para resguardar la integridad de la información."
+        ],
+        "tags": ["Sistemas de Bodega", "Reportes e Inventario", "Atención al Detalle", "Manejo de Sistemas"]
+      },
+      {
+        "id": "exp-docente-apoyo",
+        "category": "teaching",
+        "categoryLabel": "Comunicación y Apoyo",
+        "role": "Docente Suplente Ocasional",
+        "organization": "Educación y Formación",
+        "location": "Ecuador",
+        "period": "Ocasional",
+        "current": false,
+        "summary": "Apoyo ocasional en aula manteniendo la continuidad de actividades, la comunicación clara y el trato respetuoso con los estudiantes.",
+        "achievements": [
+          "Atendí dudas con paciencia y claridad, reforzando la comunicación efectiva y la responsabilidad frente a grupo."
+        ],
+        "tags": ["Comunicación Clara", "Paciencia y Empatía", "Responsabilidad"]
+      }
+    ]
+  },
+  "education": {
+    "sectionNumber": "03",
+    "sectionTitle": "Formación Académica y Reconocimientos",
+    "sectionSubtitle": "Títulos oficiales verificables que respaldan disciplina, responsabilidad y dominio de herramientas informáticas.",
+    "items": [
+      {
+        "id": "edu-ingenieria-unemi-atencion",
+        "degree": "Ingeniera de Software",
+        "institution": "Universidad Estatal de Milagro (UNEMI)",
+        "location": "Milagro, Ecuador",
+        "period": "Registro: 14 sep 2026",
+        "status": "Título de Tercer Nivel de Grado · Nacional",
+        "description": "Formación universitaria que respalda facilidad para operar sistemas informáticos de ventas, facturación, inventarios y control administrativo con precisión y orden.",
+        "highlights": [
+          "Registro SNIESE N.º 1024-2026-3452992 (Ministerio de Educación, Deporte y Cultura).",
+          "Capacidad de aprendizaje rápido de protocolos, registros digitales y herramientas de oficina."
+        ],
+        "documentId": "doc-titulo-ingenieria"
+      },
+      {
+        "id": "edu-bachiller-atencion",
+        "degree": "Bachiller Técnico en Informática",
+        "institution": "Unidad Educativa «Río Amazonas»",
+        "location": "Guayas, Ecuador",
+        "period": "28 ene 2022",
+        "status": "Área Técnica de Servicios · Calificación 9,78 / 10",
+        "description": "Formación técnica concluida con excelencia académica y reconocimiento por mejores promedios en aprovechamiento y conducta.",
+        "highlights": [
+          "Calificación final de graduación: 9,78 / 10.",
+          "Mención de Honor — Tercer Curso de Bachillerato paralelo «A» (período 2021–2022)."
+        ],
+        "documentId": "doc-titulo-bachiller"
+      }
+    ]
+  },
+  "documents": {
+    "sectionTitle": "Documentos y Reconocimientos Verificables",
+    "sectionSubtitle": "Haz clic en «Ver PDF» o «Ver imagen» para revisar cada respaldo oficial o descargarlo directamente.",
+    "items": [
+      {
+        "id": "doc-titulo-ingenieria",
+        "title": "Certificado de Registro de Título — Ingeniera de Software",
+        "category": "degree",
+        "categoryLabel": "Título de Tercer Nivel",
+        "issuer": "Ministerio de Educación, Deporte y Cultura (MINEDEC) · SNIESE — UNEMI",
+        "date": "14/09/2026",
+        "credentialId": "SNIESE 1024-2026-3452992",
+        "fileName": "titulo-ingenieria-software.pdf",
+        "filePath": "documents/titulo-ingenieria-software.pdf",
+        "description": "Certificado oficial de registro de título nacional de tercer nivel de grado otorgado por la Universidad Estatal de Milagro. Verificable en www.educacionsuperior.gob.ec."
+      },
+      {
+        "id": "doc-titulo-bachiller",
+        "title": "Título de Bachiller Técnico — Área Técnica de Servicios: Informática",
+        "category": "degree",
+        "categoryLabel": "Título de Bachiller",
+        "issuer": "Unidad Educativa «Río Amazonas» · Ministerio de Educación",
+        "date": "28/01/2022",
+        "credentialId": "Nota 9,78 / 10",
+        "fileName": "Titulo-Bachiller-Tecnico-Informatica.jpeg",
+        "filePath": "images/TituloBachiller.jpeg",
+        "description": "Título oficial de Bachiller Técnico en Informática obtenido en Guayas con calificación de 9,78 sobre 10."
+      },
+      {
+        "id": "doc-mencion-honor",
+        "title": "Mención de Honor — Mejores Promedios en Aprovechamiento y Conducta",
+        "category": "honor",
+        "categoryLabel": "Reconocimiento Académico",
+        "issuer": "Unidad Educativa «Río Amazonas»",
+        "date": "18/03/2022",
+        "credentialId": "Período 2021–2022",
+        "fileName": "Mencion-de-Honor-Victoria-Sagnay.jpeg",
+        "filePath": "images/MencionDeHonor.jpeg",
+        "description": "Distinción académica por obtener los mejores promedios en aprovechamiento y conducta durante el Tercer Curso de Bachillerato paralelo «A»."
+      }
+    ]
+  },
+  "skills": {
+    "sectionNumber": "04",
+    "sectionTitle": "Habilidades e Idiomas",
+    "sectionSubtitle": "Destrezas clave para atención al público en farmacia, manejo de inventario y operación diaria con sistemas.",
+    "technicalTitle": "Atención al Cliente y Gestión de Tienda",
+    "technical": [
+      {
+        "group": "Servicio en Mostrador",
+        "items": [
+          "Atención cordial y respetuosa",
+          "Paciencia y escucha activa",
+          "Orientación al cliente",
+          "Comunicación clara"
+        ]
+      },
+      {
+        "group": "Caja e Inventario",
+        "items": [
+          "Manejo de caja y cobros",
+          "Control de inventario y reposición",
+          "Revisión de fechas de vencimiento",
+          "Pedidos y recepción de proveedores"
+        ]
+      },
+      {
+        "group": "Operación del Local",
+        "items": [
+          "Apertura y cierre de local",
+          "Organización de perchas",
+          "Orden y limpieza",
+          "Atención al detalle"
+        ]
+      }
+    ],
+    "pedagogicalTitle": "Sistemas, Organización y Valores",
+    "pedagogical": [
+      {
+        "group": "Herramientas Informáticas",
+        "items": [
+          "Dominio ágil de sistemas de inventario",
+          "Registro ordenado de datos y reportes",
+          "Fácil adaptación a software de caja/facturación",
+          "Manejo de computadora y ofimática"
+        ]
+      },
+      {
+        "group": "Competencias Personales",
+        "items": [
+          "Honestidad y responsabilidad",
+          "Puntualidad y compromiso",
+          "Trabajo en equipo",
+          "Aprendizaje rápido"
+        ]
+      }
+    ],
+    "languagesTitle": "Idiomas",
+    "languages": [
+      {
+        "name": "Español",
+        "proficiency": "Nativo",
+        "level": 100
+      }
+    ]
+  },
+  "contact": {
+    "sectionNumber": "05",
+    "sectionTitle": "Contacto",
+    "sectionSubtitle": "Disponible de inmediato para entrevistas y oportunidades en atención al cliente y farmacia.",
+    "location": "Ecuador · Modalidad Presencial",
+    "availabilityNote": "Disponibilidad inmediata y excelente disposición para trabajar en equipo y seguir protocolos de atención.",
+    "ctaTitle": "¿Necesitas una copia lista para imprimir?",
+    "ctaDescription": "Genera al instante la versión editorial en formato A4 enfocada en atención al cliente, caja e inventario.",
+    "socialLinks": []
+  }
+}

@@ -85,20 +85,22 @@ export function Hero({
               </a>
             </div>
 
-            <div className="mt-8 flex flex-wrap items-center gap-5 border-t border-[#E4E4E7] pt-6 dark:border-[#27272A]">
-              {socialLinks.map((link) => (
-                <a
-                  key={link.label}
-                  href={link.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-1 text-xs font-medium text-[#52525B] transition-colors hover:text-[#0A0A0A] dark:text-[#A1A1AA] dark:hover:text-[#FAFAFA]"
-                >
-                  <span>{link.label}</span>
-                  <ArrowDownRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                </a>
-              ))}
-            </div>
+            {socialLinks.length > 0 && (
+              <div className="mt-8 flex flex-wrap items-center gap-5 border-t border-[#E4E4E7] pt-6 dark:border-[#27272A]">
+                {socialLinks.map((link) => (
+                  <a
+                    key={link.label}
+                    href={link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group inline-flex items-center gap-1 text-xs font-medium text-[#52525B] transition-colors hover:text-[#0A0A0A] dark:text-[#A1A1AA] dark:hover:text-[#FAFAFA]"
+                  >
+                    <span>{link.label}</span>
+                    <ArrowDownRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  </a>
+                ))}
+              </div>
+            )}
           </motion.div>
 
           <motion.div
@@ -128,8 +130,8 @@ export function Hero({
                 )}
               </div>
               <div className="mt-3 flex items-center justify-between px-1 font-mono text-[11px] tracking-wider text-[#52525B] uppercase dark:text-[#A1A1AA]">
-                <span>PERFIL HÍBRIDO</span>
-                <span>ING · DOCENCIA</span>
+                <span>{profile.photoBadgeLeft ?? 'PERFIL HÍBRIDO'}</span>
+                <span>{profile.photoBadgeRight ?? 'ING · DOCENCIA'}</span>
               </div>
             </div>
           </motion.div>

@@ -197,8 +197,10 @@ export function buildCvDocDefinition(
 ): TDocumentDefinitions {
   const { profile, experience, education, documents, skills, contact } = data;
 
+  const serviceItems = experience.items.filter((item) => item.category === 'service');
   const engineeringItems = experience.items.filter((item) => item.category === 'engineering');
   const teachingItems = experience.items.filter((item) => item.category === 'teaching');
+  const hasServiceTrack = serviceItems.length > 0;
 
   const contactParts = [
     contact.location,
@@ -270,16 +272,27 @@ export function buildCvDocDefinition(
     }))
   ];
 
+  if (serviceItems.length > 0) {
+    content.push(
+      sectionHeading('Experiencia en Atención al Cliente y Gestión Comercial'),
+      ...serviceItems.map(buildExperienceBlock)
+    );
+  }
+
   if (engineeringItems.length > 0) {
     content.push(
-      sectionHeading('Experiencia en Ingeniería de Software'),
+      sectionHeading(
+        hasServiceTrack
+          ? 'Experiencia Complementaria en Soporte TI y Sistemas'
+          : 'Experiencia en Ingeniería de Software'
+      ),
       ...engineeringItems.map(buildExperienceBlock)
     );
   }
 
   if (teachingItems.length > 0) {
     content.push(
-      sectionHeading('Experiencia Docente y Mentoría'),
+      sectionHeading(hasServiceTrack ? 'Experiencia Docente' : 'Experiencia Docente y Mentoría'),
       ...teachingItems.map(buildExperienceBlock)
     );
   }
@@ -390,7 +403,9 @@ export function buildCvDocDefinition(
                       margin: [0, 2, 0, 3]
                     },
                     {
-                      text: 'Escanea el código QR o abre el enlace para ver la versión interactiva, el proyecto EPP Monitor y los documentos verificables:',
+                      text:
+                        profile.pdfQrDescription ??
+                        'Escanea el código QR o abre el enlace para ver la versión interactiva, el proyecto EPP Monitor y los documentos verificables:',
                       fontSize: 8.25,
                       color: COLOR_MUTED,
                       margin: [0, 0, 0, 4]

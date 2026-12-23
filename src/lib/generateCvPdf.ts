@@ -123,7 +123,7 @@ function buildSkillColumn(title: string, groups: SkillGroup[]): Column {
   };
 }
 
-async function loadMonochromePhotoDataUrl(photoPath?: string): Promise<string | undefined> {
+async function loadFramedPhotoDataUrl(photoPath?: string): Promise<string | undefined> {
   if (!photoPath || typeof window === 'undefined' || typeof document === 'undefined') {
     return undefined;
   }
@@ -164,18 +164,6 @@ async function loadMonochromePhotoDataUrl(photoPath?: string): Promise<string | 
     ctx.fillStyle = '#FFFFFF';
     ctx.fillRect(0, 0, canvas.width, canvas.height);
     ctx.drawImage(img, pad, pad, innerW, innerH);
-
-    const imageData = ctx.getImageData(pad, pad, innerW, innerH);
-    const pixels = imageData.data;
-    const contrast = 1.05;
-    for (let i = 0; i < pixels.length; i += 4) {
-      const lum = 0.299 * pixels[i] + 0.587 * pixels[i + 1] + 0.114 * pixels[i + 2];
-      const adjusted = Math.min(255, Math.max(0, Math.round((lum - 128) * contrast + 128)));
-      pixels[i] = adjusted;
-      pixels[i + 1] = adjusted;
-      pixels[i + 2] = adjusted;
-    }
-    ctx.putImageData(imageData, pad, pad);
 
     ctx.strokeStyle = COLOR_RULE;
     ctx.lineWidth = 4;
@@ -569,7 +557,7 @@ export async function downloadCvPdf(data: FullCvData): Promise<void> {
   const [pdfMakeImport, vfsImport, photoDataUrl] = await Promise.all([
     import('pdfmake/build/pdfmake'),
     import('pdfmake/build/vfs_fonts'),
-    loadMonochromePhotoDataUrl(data.profile.photo)
+    loadFramedPhotoDataUrl(data.profile.photo)
   ]);
 
   const rawPdfMake = pdfMakeImport as unknown as PdfMakeModuleShape;

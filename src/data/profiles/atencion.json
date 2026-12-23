@@ -6,19 +6,19 @@
     "headline": "Atención al Cliente · Caja e Inventario",
     "subheadline": "Servicio en Mostrador · Control de Stock y Vencimientos · Manejo de Sistemas",
     "location": "Ecuador · Modalidad Presencial",
-    "availability": "Disponible de inmediato para atención al cliente y apoyo operativo en farmacia",
+    "availability": "Disponible de inmediato para atención al cliente",
     "photo": "images/Victoria.jpg",
     "photoBadgeLeft": "ATENCIÓN AL CLIENTE",
     "photoBadgeRight": "CAJA · INVENTARIO",
     "pdfFileName": "CV-Victoria-Sagnay-Atencion.pdf",
     "onlineCvUrl": "https://victoria-sg.github.io/CV/?perfil=atencion",
     "pdfQrDescription": "Escanea el código QR o abre el enlace para ver el currículum virtual y los títulos y reconocimientos verificables:",
-    "heroIntro": "Persona responsable, puntual y orientada al buen trato, con experiencia como encargada de tienda comercial (atención en mostrador, manejo de caja, control de inventario y vencimientos). Además, cuento con formación superior en sistemas e informática que me permite adaptarme con rapidez a plataformas de facturación, stock y atención en farmacia.",
+    "heroIntro": "Persona responsable, puntual y orientada al buen trato, con experiencia como Gestor de Ventas en Minimarket Vega (atención en mostrador, manejo de caja, control de inventario y vencimientos). Además, cuento con formación superior en sistemas e informática que me permite adaptarme con rapidez a plataformas de facturación, stock y atención al cliente.",
     "summaryTitle": "Perfil orientado al servicio, orden operativo y confianza",
-    "summarySubtitle": "Experiencia práctica en atención directa al público, administración de tienda y manejo ágil de sistemas informáticos.",
+    "summarySubtitle": "Experiencia práctica en atención directa al público, gestión de ventas en minimarket y manejo ágil de sistemas informáticos.",
     "summaryParagraphs": [
-      "Cuento con experiencia de seis meses como encargada de una tienda comercial, desempeñando atención cordial al cliente en mostrador, manejo responsable de caja y cobros, control de inventario y fechas de vencimiento, gestión de pedidos a proveedores, apertura y cierre de local, y organización integral de perchas.",
-      "Complemento este desempeño con prácticas en asistencia directa a usuarios y control de inventarios en la Universidad Estatal de Milagro (UNEMI), manejo de sistemas de inventario y reportes de bodega en RodNet S.A.S., y experiencia ocasional como docente suplente, fortaleciendo la comunicación clara, la paciencia y la resolución ordenada de requerimientos.",
+      "Cuento con experiencia de seis meses como Gestor de Ventas en Minimarket Vega, desempeñando atención cordial al cliente en mostrador, manejo responsable de caja y cobros, control de inventario y fechas de vencimiento, gestión de pedidos a proveedores, apertura y cierre de local, y organización integral de perchas.",
+      "Complemento este desempeño con prácticas en asistencia directa a usuarios y control de inventarios en la Universidad Estatal de Milagro (UNEMI), manejo de sistemas de inventario y reportes de bodega en RodNet S.A.S., y experiencia ocasional como docente suplente, fortaleciendo la comunicación clara, las relaciones interpersonales asertivas y la resolución ordenada de requerimientos.",
       "Destaco por mi honestidad, compromiso, rapidez para aprender protocolos de atención y facilidad para trabajar en equipo y operar herramientas digitales de punto de venta, facturación y control de stock."
     ],
     "pillars": [
@@ -36,7 +36,7 @@
     "metrics": [
       {
         "value": "6 meses",
-        "label": "Encargada de tienda comercial"
+        "label": "Gestor de Ventas · Minimarket Vega"
       },
       {
         "value": "Caja & Stock",
@@ -55,20 +55,20 @@
   "experience": {
     "sectionNumber": "02",
     "sectionTitle": "Experiencia Laboral",
-    "sectionSubtitle": "Trayectoria centrada en atención al cliente, manejo de tienda, control de inventario y soporte ordenado a usuarios.",
+    "sectionSubtitle": "Trayectoria centrada en atención al cliente, gestión de ventas en minimarket, control de inventario y soporte ordenado a usuarios.",
     "items": [
       {
         "id": "exp-tienda-comercial",
         "category": "service",
         "categoryLabel": "Atención al Cliente",
-        "role": "Encargada de Tienda",
-        "organization": "Tienda Comercial",
+        "role": "Gestor de Ventas",
+        "organization": "Minimarket Vega",
         "location": "Ecuador",
         "period": "Duración: 6 meses",
         "current": false,
         "summary": "Responsable de la operación diaria del local, garantizando atención cordial en mostrador, manejo confiable de caja y control continuo de productos.",
         "achievements": [
-          "Atendí directamente al cliente en mostrador con trato amable, paciencia y orientación oportuna en cada compra.",
+          "Atendí directamente al cliente en mostrador con trato amable, relaciones interpersonales asertivas y orientación oportuna en cada compra.",
           "Administré el manejo de caja, cobros diarios, entrega de cambios y control básico de ingresos.",
           "Realicé el control de inventario, reposición constante y revisión periódica de fechas de vencimiento para evitar mermas.",
           "Gestioné pedidos a proveedores, recepción y verificación de mercadería según stock disponible.",
@@ -127,9 +127,9 @@
         "current": false,
         "summary": "Apoyo ocasional en aula manteniendo la continuidad de actividades, la comunicación clara y el trato respetuoso con los estudiantes.",
         "achievements": [
-          "Atendí dudas con paciencia y claridad, reforzando la comunicación efectiva y la responsabilidad frente a grupo."
+          "Atendí dudas con claridad y relaciones interpersonales asertivas, reforzando la comunicación efectiva y la responsabilidad frente a grupo."
         ],
-        "tags": ["Comunicación Clara", "Paciencia y Empatía", "Responsabilidad"]
+        "tags": ["Comunicación Clara", "Relaciones Interpersonales Asertivas", "Responsabilidad"]
       }
     ]
   },
@@ -213,14 +213,14 @@
   "skills": {
     "sectionNumber": "04",
     "sectionTitle": "Habilidades e Idiomas",
-    "sectionSubtitle": "Destrezas clave para atención al público en farmacia, manejo de inventario y operación diaria con sistemas.",
+    "sectionSubtitle": "Destrezas clave para atención al público en atención al cliente, manejo de inventario y operación diaria con sistemas.",
     "technicalTitle": "Atención al Cliente y Gestión de Tienda",
     "technical": [
       {
         "group": "Servicio en Mostrador",
         "items": [
           "Atención cordial y respetuosa",
-          "Paciencia y escucha activa",
+          "Relaciones interpersonales asertivas y escucha activa",
           "Orientación al cliente",
           "Comunicación clara"
         ]
@@ -277,7 +277,7 @@
   "contact": {
     "sectionNumber": "05",
     "sectionTitle": "Contacto",
-    "sectionSubtitle": "Disponible de inmediato para entrevistas y oportunidades en atención al cliente y farmacia.",
+    "sectionSubtitle": "Disponible de inmediato para entrevistas y oportunidades en atención al cliente.",
     "location": "Ecuador · Modalidad Presencial",
     "availabilityNote": "Disponibilidad inmediata y excelente disposición para trabajar en equipo y seguir protocolos de atención.",
     "ctaTitle": "¿Necesitas una copia lista para imprimir?",

@@ -121,7 +121,7 @@ Para postular a puestos de atención al cliente o farmacia sin afectar el CV pri
 - **Perfil principal (Ingeniería & Docencia):** `https://victoria-sg.github.io/CV/`
 - **Perfil Atención al Cliente / Farmacia:** `https://victoria-sg.github.io/CV/?perfil=atencion` (también acepta `?perfil=farmacia` o `?perfil=atencion-cliente`)
 
-Esta variante edita su propio titular, experiencia (priorizando `Encargada de Tienda`), habilidades, nombre de archivo (`CV-Victoria-Sagnay-Atencion.pdf`) y código QR del PDF A4 desde [atencion.json](src/data/profiles/atencion.json), reutilizando automáticamente el correo y teléfono de `src/data/contact.json`.
+Esta variante edita su propio titular, experiencia (priorizando `Gestor de Ventas — Minimarket Vega`), habilidades, nombre de archivo (`CV-Victoria-Sagnay-Atencion.pdf`) y código QR del PDF A4 desde [atencion.json](src/data/profiles/atencion.json), reutilizando automáticamente el correo y teléfono de `src/data/contact.json`.
 
 ---
 

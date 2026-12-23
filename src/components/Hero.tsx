@@ -116,7 +116,7 @@ export function Hero({
                     src={photoUrl}
                     alt={`Retrato editorial de ${profile.fullName}`}
                     onError={() => setImageError(true)}
-                    className="h-full w-full object-cover object-top grayscale contrast-105"
+                    className="h-full w-full object-cover object-top"
                   />
                 ) : (
                   <div className="flex h-full w-full flex-col items-center justify-center gap-3 p-6 text-center">
